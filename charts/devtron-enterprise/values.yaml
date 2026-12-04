@@ -64,7 +64,7 @@ devtron:
     # Values for devtron
     devtron:
       image: "hyperion:d249b6e7-759-39913"
-      cicdImage: "devtron:b3618d1b-930-40068"
+      cicdImage: "devtron:ebf99832-930-40082"
       imagePullPolicy: IfNotPresent
       customOverrides:
         USE_CUSTOM_HTTP_TRANSPORT: "false"
