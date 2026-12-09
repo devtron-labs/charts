@@ -48,7 +48,7 @@ devtron:
     # Values for devtron
     devtron:
       image: "hyperion:d249b6e7-759-39913"
-      cicdImage: "devtron:ebf99832-930-40082"
+      cicdImage: "devtron:96b979a7-930-40093"
       imagePullPolicy: IfNotPresent
       customOverrides:
         PG_ADDR: postgresql-postgresql.devtroncd
